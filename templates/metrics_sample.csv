@@ -1,0 +1,5 @@
+date,platform,campaign,ad_set,ad,objective,spend,impressions,clicks,conversions,revenue
+2026-05-01,tiktok,TIKTOK_US_SALES_COLD_BROAD,adset_broad,hook_pain_01,purchase,35.20,18000,260,3,147.00
+2026-05-01,meta,META_US_SALES_COLD_BROAD,adset_broad,hook_proof_01,purchase,42.50,22000,198,1,49.00
+2026-05-01,google,GOOGLE_US_SEARCH_BRAND,keywords_intent,search_ad_01,purchase,55.00,4200,310,5,245.00
+2026-05-01,pinterest,PIN_US_TRAFFIC_COLD_INTEREST,interest_home,pin_list_01,purchase,18.40,12000,95,0,0

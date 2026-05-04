@@ -1,0 +1,37 @@
+{
+  "brand": "你的品牌名",
+  "product": "你的产品或服务",
+  "region": "US",
+  "language": "en",
+  "price": 49.0,
+  "gross_margin": 0.6,
+  "target_customer": "目标客户是谁，越具体越好",
+  "pain_points": [
+    "用户现在遇到的痛点 1",
+    "用户现在遇到的痛点 2"
+  ],
+  "offer": "首单优惠/免邮/限时组合/免费咨询",
+  "goal": "purchase",
+  "target_cpa": 18.0,
+  "daily_budget": 100.0,
+  "test_days": 7,
+  "platforms": [
+    "tiktok",
+    "meta",
+    "google",
+    "pinterest"
+  ],
+  "assets_available": [
+    "short_video",
+    "product_images",
+    "landing_page"
+  ],
+  "tracking": [
+    "pixel",
+    "utm"
+  ],
+  "constraints": [
+    "不能使用夸大承诺",
+    "上线前必须人工确认预算"
+  ]
+}
